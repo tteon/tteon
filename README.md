@@ -10,7 +10,7 @@ Working at the intersection of **CXL/RDMA memory hierarchies**, **LLM serving (v
 #### Selected Open-Source Systems & Benchmarks
 - **[SEOCHO](https://github.com/tteon/seocho)** ([Docs](https://seocho.blog/) · [PyPI](https://pypi.org/project/seocho/)) — Ontology-first graph memory & multi-engine agent runtime across Neo4j and Postgres.
 - **[Auto-Ontology Bench](https://github.com/tteon/auto-ontology-bench)** ([Results](https://tteon.github.io/experiments/2026-11-15-auto-ontology-postgres-vs-neo4j/)) — 1,600-request paired Postgres vs. Neo4j evaluation measuring where ontologies lift or regress SQL/Cypher generation.
-- **[GARE2E](https://github.com/tteon/gare2e) & [FinBench Replay](https://github.com/tteon/neo4j-ee-finbench)** — Reproducible Graph Agentic RAG traces, query-plan evidence, and SHA-256 offline verification.
+- **[GARE2E](https://github.com/tteon/gare2e) & [FinBench Verification](https://tteon.github.io/experiments/2026-11-18-finbench-offline-verification/)** — Reproducible Graph Agentic RAG traces, query-plan evidence, and SHA-256 offline verification.
 - **[KV-Cache Lab](https://github.com/tteon/kvcache-lab)** ([Results](https://tteon.github.io/experiments/2026-10-14-kvcache-decode-and-lru-cliff/)) — vLLM/LMCache prefix reuse, LRU eviction cliffs, and CXL vs. NVMe KV-cache tiering.
 
 #### Selected 2026 Talks & Tutorials
